@@ -1,0 +1,200 @@
+.category_page_container {
+  .wrap {
+    display: grid;
+    grid-template-columns: 25% 75%;
+  }
+  // filter
+  .filter_category_container {
+    .filter_collap {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      border-right: 1px dashed var(--color-text-slogan-silver);
+      padding-right: 30px;
+    }
+    .color_item {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: ease-in-out 0.2s;
+      &:hover {
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        scale: 1.2;
+      }
+    }
+  }
+
+  // list toy
+  .list_toy_category_container {
+    width: 100%;
+    padding-left: 30px;
+    .header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .filter_selection {
+        button {
+          border: 1px dashed var(--color-text-slogan-silver);
+          width: 200px;
+        }
+      }
+    }
+    .list_wrap {
+      width: 100%;
+
+      margin-top: 50px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+  }
+}
+@media screen and (min-width: 1800px) {
+  .category_page_container {
+    .banner_ {
+      img {
+      }
+      h1 {
+      }
+    }
+    .wrap {
+    }
+    // filter
+    .filter_category_container {
+      .filter_collap {
+      }
+      .color_item {
+        &:hover {
+        }
+      }
+    }
+
+    // list toy
+    .list_toy_category_container {
+      .header {
+        .filter_selection {
+          button {
+          }
+        }
+      }
+      .list_wrap {
+      }
+    }
+  }
+}
+// màn hình deskop laptop dạng nhỏ
+@media screen and (min-width: 1024px) and (max-width: 1799px) {
+  .category_page_container {
+    .banner_ {
+      img {
+      }
+      h1 {
+      }
+    }
+    .wrap {
+    }
+    // filter
+    .filter_category_container {
+      .filter_collap {
+      }
+      .color_item {
+        &:hover {
+        }
+      }
+    }
+
+    // list toy
+    .list_toy_category_container {
+      .header {
+        .filter_selection {
+          button {
+          }
+        }
+      }
+      .list_wrap {
+      }
+    }
+  }
+}
+
+// Kích thước màn hình trung bình (Tablet)
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .category_page_container {
+    .banner_ {
+      img {
+      }
+      h1 {
+      }
+    }
+    .wrap {
+    }
+    // filter
+    .filter_category_container {
+      .filter_collap {
+      }
+      .color_item {
+        &:hover {
+        }
+      }
+    }
+
+    // list toy
+    .list_toy_category_container {
+      .header {
+        .filter_selection {
+          button {
+          }
+        }
+      }
+      .list_wrap {
+      }
+    }
+  }
+}
+
+// Kích thước màn hình nhỏ (Mobile)
+@media screen and (max-width: 767px) {
+  .category_page_container {
+    .banner_ {
+      img {
+      }
+      h1 {
+        font-size: 28px;
+      }
+    }
+    .wrap {
+      grid-template-columns: 1fr;
+    }
+    // filter
+    .filter_category_container {
+      display: none;
+      .filter_collap {
+      }
+      .color_item {
+        &:hover {
+        }
+      }
+    }
+
+    // list toy
+    .list_toy_category_container {
+      padding: 0;
+      .header {
+        p {
+          display: none;
+        }
+        .filter_selection {
+          button {
+          }
+        }
+      }
+      .list_wrap {
+        margin-top: 30px;
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}

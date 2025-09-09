@@ -1,0 +1,130 @@
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  .countdown-item:nth-child(4):after {
+    display: none !important;
+  }
+  .countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-width: 80px;
+    &:after {
+      content: " ";
+      width: 1px;
+      height: 35px;
+      right: -22px;
+      background: currentcolor;
+      display: block;
+      position: absolute;
+      top: 20px;
+    }
+
+    .countdown-number {
+      font-size: 50px;
+      font-weight: 500;
+    }
+
+    .countdown-label {
+      font-size: 16px;
+      color: #333;
+      margin-top: 4px;
+    }
+  }
+
+  // Remove divider on last item
+  .countdown-item:last-child .divider {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1800px) {
+  .countdown-container {
+    .countdown-item:nth-child(4):after {
+    }
+    .countdown-item {
+      &:after {
+      }
+
+      .countdown-number {
+      }
+
+      .countdown-label {
+      }
+    }
+
+    // Remove divider on last item
+    .countdown-item:last-child .divider {
+    }
+  }
+}
+// màn hình deskop laptop dạng nhỏ
+@media screen and (min-width: 1024px) and (max-width: 1799px) {
+  .countdown-container {
+    .countdown-item:nth-child(4):after {
+    }
+    .countdown-item {
+      &:after {
+      }
+
+      .countdown-number {
+      }
+
+      .countdown-label {
+      }
+    }
+
+    // Remove divider on last item
+    .countdown-item:last-child .divider {
+    }
+  }
+}
+
+// Kích thước màn hình trung bình (Tablet)
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .countdown-container {
+    .countdown-item:nth-child(4):after {
+    }
+    .countdown-item {
+      &:after {
+      }
+
+      .countdown-number {
+      }
+
+      .countdown-label {
+      }
+    }
+
+    // Remove divider on last item
+    .countdown-item:last-child .divider {
+    }
+  }
+}
+
+// Kích thước màn hình nhỏ (Mobile)
+@media screen and (max-width: 767px) {
+  .countdown-container {
+    .countdown-item:nth-child(4):after {
+    }
+    .countdown-item {
+      min-width: 0;
+      &:after {
+      }
+
+      .countdown-number {
+        font-size: 40px;
+      }
+
+      .countdown-label {
+      }
+    }
+
+    // Remove divider on last item
+    .countdown-item:last-child .divider {
+    }
+  }
+}

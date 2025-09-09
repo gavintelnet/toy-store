@@ -1,0 +1,23 @@
+@import "global.scss";
+@import "variables.scss";
+
+// components
+@import "components/_top_bar.scss";
+@import "components/_nav_header";
+@import "components/_header";
+@import "components/_slider_promotion";
+@import "components/_home_category";
+@import "components/_footer";
+@import "components/menu_footer";
+@import "components/_shop_by_age";
+@import "components/_specail_offer";
+@import "components/home_banner";
+@import "components/home_toy_and_game";
+@import "components/home_new_arrival";
+@import "components/home_latest_news";
+@import "components/home_top_brands";
+
+// pages
+@import "pages/page_category";
+@import "pages/page_not_found";
+@import "pages/page_detail_product";

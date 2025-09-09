@@ -1,0 +1,21 @@
+.nav_header_container {
+  width: 100%;
+  .nav_list_container {
+    padding: 20px;
+    .nav_list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 50px;
+      .nav_child {
+        p {
+          font-weight: 600;
+          white-space: nowrap;
+          margin-bottom: 10px;
+        }
+        .link_nav {
+          line-height: 1.6;
+        }
+      }
+    }
+  }
+}

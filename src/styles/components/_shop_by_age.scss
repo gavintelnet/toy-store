@@ -1,0 +1,71 @@
+.shop_by_age_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  h2 {
+    font-weight: 600;
+    font-size: var(--home_title_component_size);
+  }
+  .list_age {
+    // width: 100%;
+    // display: grid;
+    // grid-template-columns: repeat(5, 1fr);
+    // gap: 10px;
+    div:nth-child(1) > .list_age_item:before {
+      background-color: #d6e9f1;
+    }
+    div:nth-child(2) > .list_age_item:before {
+      background-color: #f3d5cd;
+    }
+    div:nth-child(3) > .list_age_item:before {
+      background-color: #cbddb9;
+    }
+    div:nth-child(4) > .list_age_item:before {
+      background-color: #ceccf2;
+    }
+    div:nth-child(5) > .list_age_item:before {
+      background-color: #ffedb4;
+    }
+    .list_age_item {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      .age {
+        position: absolute;
+        p:nth-child(1) {
+          font-size: 24px;
+          line-height: 30px;
+        }
+      }
+      img {
+        width: 100%;
+        height: auto;
+      }
+      &:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: transparent;
+        mask-image: url("../../assets/age_bg.webp");
+        -webkit-mask-image: url("../../assets/age_bg.webp");
+        mask-size: contain;
+        -webkit-mask-size: contain;
+        mask-repeat: no-repeat;
+        -webkit-mask-repeat: no-repeat;
+        mask-position: center;
+        -webkit-mask-position: center;
+        transition: all 0.3s ease-in-out;
+      }
+    }
+    .list_age_item:hover:before {
+      opacity: 0;
+      transform: scale(1.2);
+    }
+  }
+}

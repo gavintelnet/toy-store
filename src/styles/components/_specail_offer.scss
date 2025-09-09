@@ -1,0 +1,123 @@
+.special_offer_container {
+  display: grid;
+  grid-template-columns: 49% 49%;
+  gap: 2%;
+  min-height: 920px;
+  .banner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    // justify-content: center;
+    text-align: center;
+    gap: 10px;
+    padding: 20px;
+    &:after {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      content: " ";
+      z-index: -1;
+      background-image: url("../../assets/special_offer.webp");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      top: 0;
+      border-radius: 20px;
+    }
+    h2 {
+      font-size: 35px;
+      font-weight: 600;
+    }
+  }
+  .top_pick {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 60px;
+    h3 {
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .list_top_pick {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 60px 15px;
+      height: 100%;
+    }
+  }
+}
+@media screen and (min-width: 1800px) {
+  .special_offer_container {
+    .banner {
+      &:after {
+      }
+      h2 {
+      }
+    }
+    .top_pick {
+      h3 {
+      }
+      .list_top_pick {
+      }
+    }
+  }
+}
+// màn hình deskop laptop dạng nhỏ
+@media screen and (min-width: 1024px) and (max-width: 1799px) {
+  .special_offer_container {
+    .banner {
+      &:after {
+      }
+      h2 {
+      }
+    }
+    .top_pick {
+      h3 {
+      }
+      .list_top_pick {
+      }
+    }
+  }
+}
+
+// Kích thước màn hình trung bình (Tablet)
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .special_offer_container {
+    .banner {
+      &:after {
+      }
+      h2 {
+      }
+    }
+    .top_pick {
+      h3 {
+      }
+      .list_top_pick {
+      }
+    }
+  }
+}
+
+// Kích thước màn hình nhỏ (Mobile)
+@media screen and (max-width: 767px) {
+  .special_offer_container {
+    grid-template-columns: 1fr;
+    .banner {
+      padding: 0;
+      &:after {
+        opacity: 0.5;
+      }
+      h2 {
+      }
+    }
+    .top_pick {
+      gap: 10px;
+      h3 {
+      }
+      .list_top_pick {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}

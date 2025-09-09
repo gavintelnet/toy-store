@@ -1,0 +1,74 @@
+.header_container {
+  padding: 22px 0px;
+  .burger_menu {
+    display: none;
+  }
+  img {
+    width: 150px;
+    height: auto;
+  }
+  .menu_deskop {
+  }
+  .header_right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 25px;
+  }
+}
+
+@media screen and (min-width: 1800px) {
+  .burger_menu {
+  }
+  img {
+  }
+  .menu_deskop {
+  }
+  .header_right {
+  }
+}
+// màn hình deskop laptop dạng nhỏ
+@media screen and (min-width: 1024px) and (max-width: 1799px) {
+  .burger_menu {
+  }
+  img {
+  }
+  .menu_deskop {
+  }
+  .header_right {
+  }
+}
+
+// Kích thước màn hình trung bình (Tablet)
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .burger_menu {
+    display: block !important;
+  }
+  img {
+  }
+  .menu_deskop {
+    display: none;
+  }
+  .header_right {
+  }
+}
+
+// Kích thước màn hình nhỏ (Mobile)
+@media screen and (max-width: 767px) {
+  .burger_menu {
+    display: block !important;
+  }
+  img {
+  }
+  .menu_deskop {
+    display: none;
+  }
+  .header_right {
+    svg {
+      font-size: 20px;
+    }
+    .menu_languges {
+      display: none;
+    }
+  }
+}

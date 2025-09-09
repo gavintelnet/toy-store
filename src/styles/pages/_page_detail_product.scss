@@ -1,0 +1,545 @@
+.detail_product_container {
+  padding: 0px 3%;
+  .detail_wrap {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 20px;
+    .img_product_wrap {
+      display: flex;
+      max-height: 700px;
+      img {
+        border-radius: 12px;
+      }
+      .slide_container {
+        width: 260px;
+        .slide_content {
+          height: 650px;
+          .slide_item {
+            flex-basis: 33.3333%;
+            img {
+              width: 100%;
+              height: auto;
+            }
+          }
+        }
+      }
+      .img_main {
+        transition: 0.3s ease-out;
+        width: 100%;
+        height: auto;
+        &:hover {
+          // transform: scale(1.2);
+        }
+      }
+    }
+    .infor_product {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .name {
+        font-size: 32px;
+      }
+      .description {
+        color: var(--color-text-slogan-silver);
+        font-weight: 500;
+      }
+      .reviews {
+        margin-top: -12px;
+      }
+      .price {
+        font-size: 22px;
+        color: var(--color-text-slogan-silver);
+      }
+      .color {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        .color_name {
+          span:nth-child(1) {
+            font-weight: 500;
+            font-size: 19px;
+          }
+          span:nth-child(2) {
+            color: var(--color-text-slogan-silver);
+          }
+        }
+        .color_list {
+          display: flex;
+          align-items: center;
+          gap: 16px;
+          .color_item {
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: ease-in-out 0.2s;
+            &:hover {
+              border: 1px solid rgba(0, 0, 0, 0.5);
+              scale: 1.2;
+            }
+          }
+        }
+      }
+      .other_element {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        .element_list {
+          .label {
+            font-weight: 500;
+            font-size: 19px;
+          }
+          .element_item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+            .type_element {
+              border: 1px solid var(--color-text-slogan-silver);
+              border-radius: 5px;
+              padding: 8px 10px;
+              &:hover {
+                background-color: var(--color-badget-discount-background);
+                color: var(--color-white);
+                cursor: pointer;
+                transition: 0.2s ease-in;
+              }
+            }
+          }
+        }
+      }
+      .group_btn {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        .add_to_cart {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          gap: 10px;
+          .quantity {
+            display: flex;
+            align-items: center;
+            border: 1px dashed var(--color-base-solid-button-labels);
+            padding: 5px;
+            border-radius: 8px;
+            // width: 140px;
+            .decrease,
+            .increase {
+              width: 30px;
+              text-align: center;
+              cursor: pointer;
+              background-color: #ffff;
+              box-shadow: none;
+              color: black;
+            }
+            input {
+              border: none;
+              box-shadow: none;
+              text-align: center;
+            }
+          }
+        }
+        .buy_now,
+        .btn {
+          padding: 16px 0px;
+          color: var(--color-white);
+          border-radius: 18px;
+          text-align: center;
+          cursor: pointer;
+          width: 100%;
+        }
+        .btn {
+          background-color: var(--color-button);
+          transition: 0.2s ease-in;
+
+          &:hover {
+            background-color: var(--color-base-solid-button-labels);
+          }
+        }
+        .wishlist {
+          border-radius: 50%;
+          width: 85px;
+          height: 55px;
+          border: 1px dashed var(--color-base-solid-button-labels);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          transition: 0.2s ease-in;
+          &:hover {
+            background-color: var(--color-base-solid-button-labels);
+            color: #ffff;
+          }
+        }
+        .btn_mobile {
+          display: none;
+        }
+        .buy_now {
+          background-color: var(--color-base-solid-button-labels);
+          transition: 0.2s ease-in;
+
+          &:hover {
+            background-color: var(--color-button);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 1800px) {
+  .detail_product_container {
+    .detail_wrap {
+      .img_product_wrap {
+        img {
+        }
+        .slide_container {
+          .slide_content {
+            .slide_item {
+              img {
+              }
+            }
+          }
+        }
+        .img_main {
+          &:hover {
+          }
+        }
+      }
+      .infor_product {
+        .name {
+        }
+        .description {
+        }
+        .reviews {
+        }
+        .price {
+        }
+        .color {
+          .color_name {
+            span:nth-child(1) {
+            }
+            span:nth-child(2) {
+            }
+          }
+          .color_list {
+            .color_item {
+              &:hover {
+              }
+            }
+          }
+        }
+        .other_element {
+          .element_list {
+            .label {
+            }
+            .element_item {
+              .type_element {
+                &:hover {
+                }
+              }
+            }
+          }
+        }
+        .group_btn {
+          .add_to_cart {
+            .quantity {
+              .decrease,
+              .increase {
+              }
+              input {
+              }
+            }
+          }
+          .buy_now,
+          .btn {
+          }
+          .btn {
+            &:hover {
+            }
+          }
+          .wishlist {
+            &:hover {
+            }
+          }
+          .buy_now {
+            &:hover {
+            }
+          }
+        }
+      }
+    }
+  }
+}
+// màn hình deskop laptop dạng nhỏ
+@media screen and (min-width: 1024px) and (max-width: 1799px) {
+  .detail_product_container {
+    .detail_wrap {
+      .img_product_wrap {
+        img {
+        }
+        .slide_container {
+          .slide_content {
+            height: 400px;
+            .slide_item {
+              img {
+              }
+            }
+          }
+        }
+        .img_main {
+          &:hover {
+          }
+        }
+      }
+      .infor_product {
+        .name {
+        }
+        .description {
+        }
+        .reviews {
+        }
+        .price {
+        }
+        .color {
+          .color_name {
+            span:nth-child(1) {
+            }
+            span:nth-child(2) {
+            }
+          }
+          .color_list {
+            .color_item {
+              &:hover {
+              }
+            }
+          }
+        }
+        .other_element {
+          .element_list {
+            .label {
+            }
+            .element_item {
+              .type_element {
+                &:hover {
+                }
+              }
+            }
+          }
+        }
+        .group_btn {
+          .add_to_cart {
+            .quantity {
+              .decrease,
+              .increase {
+              }
+              input {
+              }
+            }
+          }
+          .buy_now,
+          .btn {
+          }
+          .btn {
+            &:hover {
+            }
+          }
+          .wishlist {
+            &:hover {
+            }
+          }
+          .buy_now {
+            &:hover {
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Kích thước màn hình trung bình (Tablet)
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .detail_product_container {
+    .detail_wrap {
+      .img_product_wrap {
+        img {
+        }
+        .slide_container {
+          .slide_content {
+            .slide_item {
+              img {
+              }
+            }
+          }
+        }
+        .img_main {
+          &:hover {
+          }
+        }
+      }
+      .infor_product {
+        .name {
+        }
+        .description {
+        }
+        .reviews {
+        }
+        .price {
+        }
+        .color {
+          .color_name {
+            span:nth-child(1) {
+            }
+            span:nth-child(2) {
+            }
+          }
+          .color_list {
+            .color_item {
+              &:hover {
+              }
+            }
+          }
+        }
+        .other_element {
+          .element_list {
+            .label {
+            }
+            .element_item {
+              .type_element {
+                &:hover {
+                }
+              }
+            }
+          }
+        }
+        .group_btn {
+          .add_to_cart {
+            .quantity {
+              .decrease,
+              .increase {
+              }
+              input {
+              }
+            }
+          }
+          .buy_now,
+          .btn {
+          }
+          .btn {
+            &:hover {
+            }
+          }
+          .wishlist {
+            &:hover {
+            }
+          }
+          .buy_now {
+            &:hover {
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Kích thước màn hình nhỏ (Mobile)
+@media screen and (max-width: 767px) {
+  .detail_product_container {
+    .detail_wrap {
+      grid-template-columns: 100%;
+      .img_product_wrap {
+        flex-direction: column-reverse;
+        img {
+        }
+        .slide_container {
+          .slide_content {
+            flex-direction: row;
+            height: max-content !important;
+            .slide_item {
+              img {
+              }
+            }
+          }
+        }
+        .img_main {
+          &:hover {
+          }
+        }
+      }
+      .infor_product {
+        .name {
+        }
+        .description {
+        }
+        .reviews {
+        }
+        .price {
+        }
+        .color {
+          .color_name {
+            span:nth-child(1) {
+            }
+            span:nth-child(2) {
+            }
+          }
+          .color_list {
+            .color_item {
+              &:hover {
+              }
+            }
+          }
+        }
+        .other_element {
+          .element_list {
+            .label {
+            }
+            .element_item {
+              .type_element {
+                &:hover {
+                }
+              }
+            }
+          }
+        }
+        .group_btn {
+          .add_to_cart {
+            .quantity {
+              .decrease,
+              .increase {
+              }
+              input {
+              }
+            }
+            .btn_pc {
+              display: none;
+            }
+          }
+          .buy_now,
+          .btn {
+          }
+          .btn {
+            &:hover {
+            }
+          }
+          .wishlist {
+            width: 50px;
+            height: 50px;
+            &:hover {
+            }
+          }
+          .btn_mobile {
+            display: block;
+          }
+          .buy_now {
+            &:hover {
+            }
+          }
+        }
+      }
+    }
+  }
+}
